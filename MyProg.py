@@ -1,5 +1,5 @@
-a = int(input("Enter a number:"))
-b = int(input("Enter a number:"))
+a = 10
+b = 20
 
 if a>b:
     print(a)
